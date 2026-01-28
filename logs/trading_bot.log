@@ -1,0 +1,7 @@
+2026-01-28 12:56:24 | INFO | Initializing Client in PAPER mode (Testnet: True)
+2026-01-28 12:56:24 | INFO | [PAPER] Attempting to place BUY LIMIT for 10 BTCUSDT
+2026-01-28 12:56:25 | DEBUG | Generating mock response...
+2026-01-28 12:56:25 | ERROR | System Error: type str doesn't define __round__ method
+2026-01-28 12:59:36 | INFO | Initializing Client in PAPER mode (Testnet: True)
+2026-01-28 12:59:36 | INFO | [PAPER] Attempting to place BUY LIMIT for 10 BTCUSDT
+2026-01-28 13:04:45 | WARNING | Validation failed: ["Invalid side: BU. Must be one of ['BUY', 'SELL'].", "Invalid order type: M. Must be one of ['MARKET', 'LIMIT']."]
